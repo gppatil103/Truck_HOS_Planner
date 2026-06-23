@@ -14,7 +14,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Load local .env file for development
 load_dotenv(BASE_DIR / ".env")
 
-SECRET_KEY = os.getenv("SECRET_KEY")
+SECRET_KEY = 'o!)&z%r36t8pxpj!8ukio460v84-jj=tqr13y=jsu$^aa*imch'
 # DEBUG defaults to False unless explicitly set to "True" in the environment
 DEBUG = os.getenv("DEBUG", "False") == "True"
 
